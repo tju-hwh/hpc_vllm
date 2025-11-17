@@ -1,0 +1,664 @@
+INFO 06-24 04:31:47 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:31:58 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:58 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:58 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:58 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:58 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:58 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:58 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:58 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:58 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:58 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:58 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:58 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:59 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:59 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:59 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-24 04:31:59 [config.py:717] This model supports multiple tasks: {'embed', 'generate', 'reward', 'classify', 'score'}. Defaulting to 'generate'.
+INFO 06-24 04:31:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-24 04:31:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+WARNING 06-24 04:31:59 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-24 04:32:00 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:03 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-24 04:32:04 [__init__.py:239] Automatically detected platform cuda.
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:06 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=None, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_7 pid=44198)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7efeb1224d40>
+[1;36m(EngineCore_6 pid=44193)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fde971418e0>
+[1;36m(EngineCore_2 pid=44395)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fb1e547a480>
+[1;36m(EngineCore_4 pid=44119)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f7cc1d01640>
+[1;36m(EngineCore_0 pid=44187)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f91a4d579b0>
+[1;36m(EngineCore_5 pid=44405)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f056dce7e60>
+[1;36m(EngineCore_3 pid=44602)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fabf1afb830>
+[1;36m(EngineCore_1 pid=44400)[0;0m WARNING 06-24 04:32:06 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f6fa6375f40>
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=7 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=0 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=6 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=2 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=1 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=4 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=5 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:09 [parallel_state.py:883] Adjusting world_size=8 rank=3 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:09 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:09 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 7 in world size 8 is assigned as DP rank 7, PP rank 0, TP rank 0
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 1 in world size 8 is assigned as DP rank 1, PP rank 0, TP rank 0
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 3 in world size 8 is assigned as DP rank 3, PP rank 0, TP rank 0
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 2 in world size 8 is assigned as DP rank 2, PP rank 0, TP rank 0
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 6 in world size 8 is assigned as DP rank 6, PP rank 0, TP rank 0
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 0 in world size 8 is assigned as DP rank 0, PP rank 0, TP rank 0
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 4 in world size 8 is assigned as DP rank 4, PP rank 0, TP rank 0
+[1;36m(EngineCore_7 pid=44198)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:13 [parallel_state.py:1004] rank 5 in world size 8 is assigned as DP rank 5, PP rank 0, TP rank 0
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_1 pid=44400)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_3 pid=44602)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_2 pid=44395)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_4 pid=44119)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_0 pid=44187)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_6 pid=44193)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:13 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_5 pid=44405)[0;0m WARNING 06-24 04:32:13 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:13 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:18 [loader.py:458] Loading weights took 4.65 seconds
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:18 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 4.807942 seconds
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:18 [loader.py:458] Loading weights took 4.94 seconds
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:18 [loader.py:458] Loading weights took 5.10 seconds
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:18 [loader.py:458] Loading weights took 5.24 seconds
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:18 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.084497 seconds
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:18 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.264300 seconds
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:19 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.394181 seconds
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:19 [loader.py:458] Loading weights took 5.78 seconds
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:19 [loader.py:458] Loading weights took 5.77 seconds
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:19 [loader.py:458] Loading weights took 5.78 seconds
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:19 [loader.py:458] Loading weights took 5.76 seconds
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:19 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.926901 seconds
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:19 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.918969 seconds
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:19 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.936729 seconds
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:19 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.941210 seconds
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,800 tokens
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.73x
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 57,328 tokens
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.99x
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:634] GPU KV cache size: 56,608 tokens
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:21 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 27.64x
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.72 seconds
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.70 seconds
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 3.21 seconds
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.70 seconds
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.68 seconds
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 3.85 seconds
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 3.31 seconds
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:22 [core.py:159] init engine (profile, create kv cache, warmup model) took 3.06 seconds
+[1;36m(EngineCore_4 pid=44119)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 4 ready.
+[1;36m(EngineCore_0 pid=44187)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 0 ready.
+[1;36m(EngineCore_3 pid=44602)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 3 ready.
+[1;36m(EngineCore_7 pid=44198)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+[1;36m(EngineCore_1 pid=44400)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 7 ready.
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 1 ready.
+[1;36m(EngineCore_6 pid=44193)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 6 ready.
+[1;36m(EngineCore_2 pid=44395)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 2 ready.
+[1;36m(EngineCore_5 pid=44405)[0;0m INFO 06-24 04:32:22 [core.py:655] DP engine!!!
+INFO 06-24 04:32:22 [core_client.py:439] Core engine process 5 ready.
+Rank 5 --- start 45, end 54
+Rank 1 --- start 9, end 18
+Rank 2 --- start 18, end 27
+Rank 0 --- start 0, end 9
+Rank 4 --- start 36, end 45
+Rank 6 --- start 54, end 63
+Rank 3 --- start 27, end 36
+Rank 7 --- start 63, end 72
+Rank 5, Batch 0: execute time=11.295401334762573
+Rank 5 --- Sample 45 --- request_id 0: Generated tokens=200
+Rank 5 --- Sample 46 --- request_id 1: Generated tokens=36
+Rank 5 --- Sample 47 --- request_id 2: Generated tokens=65
+Rank 5 --- Sample 48 --- request_id 3: Generated tokens=105
+Rank 5 --- Sample 49 --- request_id 4: Generated tokens=36
+Rank 5 --- Sample 50 --- request_id 5: Generated tokens=1
+Rank 5 --- Sample 51 --- request_id 6: Generated tokens=90
+Rank 5 --- Sample 52 --- request_id 7: Generated tokens=515
+Rank 5 --- Sample 53 --- request_id 8: Generated tokens=464
+Rank 5 --- start 117, end 126
+Rank 7, Batch 0: execute time=14.03101134300232
+Rank 7 --- Sample 64 --- request_id 1: Generated tokens=431
+Rank 7 --- Sample 65 --- request_id 2: Generated tokens=126
+Rank 7 --- Sample 66 --- request_id 3: Generated tokens=267
+Rank 7 --- Sample 67 --- request_id 4: Generated tokens=203
+Rank 7 --- Sample 68 --- request_id 5: Generated tokens=36
+Rank 7 --- Sample 69 --- request_id 6: Generated tokens=190
+Rank 7 --- Sample 70 --- request_id 7: Generated tokens=81
+Rank 7 --- Sample 71 --- request_id 8: Generated tokens=36
+Rank 7 --- start 135, end 144
+Rank 2, Batch 0: execute time=14.07038402557373
+Rank 2 --- Sample 18 --- request_id 0: Generated tokens=134
+Rank 2 --- Sample 19 --- request_id 1: Generated tokens=74
+Rank 2 --- Sample 20 --- request_id 2: Generated tokens=343
+Rank 2 --- Sample 21 --- request_id 3: Generated tokens=160
+Rank 2 --- Sample 22 --- request_id 4: Generated tokens=213
+Rank 2 --- Sample 23 --- request_id 5: Generated tokens=13
+Rank 2 --- Sample 24 --- request_id 6: Generated tokens=464
+Rank 2 --- Sample 26 --- request_id 8: Generated tokens=211
+Rank 2 --- start 90, end 99
+Rank 1, Batch 0: execute time=14.093321800231934
+Rank 1 --- Sample 9 --- request_id 0: Generated tokens=207
+Rank 1 --- Sample 10 --- request_id 1: Generated tokens=21
+Rank 1 --- Sample 11 --- request_id 2: Generated tokens=80
+Rank 1 --- Sample 13 --- request_id 4: Generated tokens=23
+Rank 1 --- Sample 14 --- request_id 5: Generated tokens=95
+Rank 1 --- Sample 15 --- request_id 6: Generated tokens=156
+Rank 1 --- Sample 17 --- request_id 8: Generated tokens=80
+Rank 1 --- start 81, end 90
+Rank 3, Batch 0: execute time=14.033138751983643
+Rank 3 --- Sample 27 --- request_id 0: Generated tokens=25
+Rank 3 --- Sample 28 --- request_id 1: Generated tokens=175
+Rank 3 --- Sample 29 --- request_id 2: Generated tokens=32
+Rank 3 --- Sample 30 --- request_id 3: Generated tokens=212
+Rank 3 --- Sample 33 --- request_id 6: Generated tokens=592
+Rank 3 --- Sample 34 --- request_id 7: Generated tokens=71
+Rank 3 --- Sample 35 --- request_id 8: Generated tokens=267
+Rank 3 --- start 99, end 108
+Rank 0, Batch 0: execute time=14.043383121490479
+Rank 0 --- Sample 0 --- request_id 0: Generated tokens=631
+Rank 0 --- Sample 1 --- request_id 1: Generated tokens=372
+Rank 0 --- Sample 2 --- request_id 2: Generated tokens=183
+Rank 0 --- Sample 4 --- request_id 4: Generated tokens=160
+Rank 0 --- Sample 5 --- request_id 5: Generated tokens=42
+Rank 0 --- Sample 6 --- request_id 6: Generated tokens=42
+Rank 0 --- Sample 7 --- request_id 7: Generated tokens=79
+Rank 0 --- Sample 8 --- request_id 8: Generated tokens=76
+Batch 0 completed by all ranks.
+Rank 0 --- start 72, end 81
+Rank 4, Batch 0: execute time=14.109510898590088
+Rank 4 --- Sample 36 --- request_id 0: Generated tokens=646
+Rank 4 --- Sample 37 --- request_id 1: Generated tokens=357
+Rank 4 --- Sample 38 --- request_id 2: Generated tokens=263
+Rank 4 --- Sample 39 --- request_id 3: Generated tokens=292
+Rank 4 --- Sample 40 --- request_id 4: Generated tokens=98
+Rank 4 --- Sample 41 --- request_id 5: Generated tokens=156
+Rank 4 --- Sample 42 --- request_id 6: Generated tokens=103
+Rank 4 --- Sample 43 --- request_id 7: Generated tokens=464
+Rank 4 --- Sample 44 --- request_id 8: Generated tokens=170
+Rank 4 --- start 108, end 117
+Rank 6, Batch 0: execute time=14.035979270935059
+Rank 6 --- Sample 55 --- request_id 1: Generated tokens=14
+Rank 6 --- Sample 56 --- request_id 2: Generated tokens=302
+Rank 6 --- Sample 57 --- request_id 3: Generated tokens=276
+Rank 6 --- Sample 58 --- request_id 4: Generated tokens=274
+Rank 6 --- Sample 59 --- request_id 5: Generated tokens=555
+Rank 6 --- Sample 60 --- request_id 6: Generated tokens=235
+Rank 6 --- Sample 61 --- request_id 7: Generated tokens=52
+Rank 6 --- Sample 62 --- request_id 8: Generated tokens=75
+Rank 6 --- start 126, end 135
+Rank 1, Batch 1: execute time=49.34735035896301
+Rank 1 --- Sample 81 --- request_id 9: Generated tokens=1534
+Rank 1 --- Sample 82 --- request_id 10: Generated tokens=6
+Rank 1 --- Sample 83 --- request_id 11: Generated tokens=64
+Rank 1 --- Sample 84 --- request_id 12: Generated tokens=1768
+Rank 1 --- Sample 85 --- request_id 13: Generated tokens=207
+Rank 1 --- Sample 87 --- request_id 15: Generated tokens=743
+Rank 1 --- Sample 88 --- request_id 16: Generated tokens=215
+Rank 1 --- Sample 89 --- request_id 17: Generated tokens=14
+Rank 1 --- start 153, end 162
+Rank 0, Batch 1: execute time=49.344794034957886
+Rank 0 --- Sample 72 --- request_id 9: Generated tokens=105
+Rank 0 --- Sample 73 --- request_id 10: Generated tokens=21
+Rank 0 --- Sample 74 --- request_id 11: Generated tokens=132
+Rank 0 --- Sample 75 --- request_id 12: Generated tokens=86
+Rank 0 --- Sample 76 --- request_id 13: Generated tokens=1505
+Rank 0 --- Sample 77 --- request_id 14: Generated tokens=119
+Rank 0 --- Sample 78 --- request_id 15: Generated tokens=21
+Rank 0 --- Sample 80 --- request_id 17: Generated tokens=1063
+Batch 1 completed by all ranks.
+Rank 0 --- start 144, end 153
+Rank 6, Batch 1: execute time=49.34636330604553
+Rank 6 --- Sample 126 --- request_id 9: Generated tokens=25
+Rank 6 --- Sample 127 --- request_id 10: Generated tokens=14
+Rank 6 --- Sample 128 --- request_id 11: Generated tokens=1645
+Rank 6 --- Sample 129 --- request_id 12: Generated tokens=89
+Rank 6 --- Sample 131 --- request_id 14: Generated tokens=42
+Rank 6 --- Sample 132 --- request_id 15: Generated tokens=68
+Rank 6 --- Sample 133 --- request_id 16: Generated tokens=195
+Rank 6 --- Sample 134 --- request_id 17: Generated tokens=1464
+Rank 6 --- start 198, end 207
+Rank 3, Batch 1: execute time=49.346128702163696
+Rank 3 --- Sample 99 --- request_id 9: Generated tokens=21
+Rank 3 --- Sample 100 --- request_id 10: Generated tokens=14
+Rank 3 --- Sample 102 --- request_id 12: Generated tokens=77
+Rank 3 --- Sample 103 --- request_id 13: Generated tokens=1
+Rank 3 --- Sample 104 --- request_id 14: Generated tokens=288
+Rank 3 --- Sample 105 --- request_id 15: Generated tokens=156
+Rank 3 --- Sample 106 --- request_id 16: Generated tokens=39
+Rank 3 --- Sample 107 --- request_id 17: Generated tokens=408
+Rank 3 --- start 171, end 180
+Rank 4, Batch 1: execute time=49.3448760509491
+Rank 4 --- Sample 108 --- request_id 9: Generated tokens=1
+Rank 4 --- Sample 110 --- request_id 11: Generated tokens=21
+Rank 4 --- Sample 111 --- request_id 12: Generated tokens=290
+Rank 4 --- Sample 112 --- request_id 13: Generated tokens=36
+Rank 4 --- Sample 114 --- request_id 15: Generated tokens=21
+Rank 4 --- Sample 115 --- request_id 16: Generated tokens=320
+Rank 4 --- Sample 116 --- request_id 17: Generated tokens=344
+Rank 4 --- start 180, end 189
+Rank 5, Batch 1: execute time=25.5050790309906
+Rank 5 --- Sample 117 --- request_id 9: Generated tokens=200
+Rank 5 --- Sample 118 --- request_id 10: Generated tokens=1168
+Rank 5 --- Sample 119 --- request_id 11: Generated tokens=13
+Rank 5 --- Sample 120 --- request_id 12: Generated tokens=126
+Rank 5 --- Sample 121 --- request_id 13: Generated tokens=631
+Rank 5 --- Sample 122 --- request_id 14: Generated tokens=65
+Rank 5 --- Sample 123 --- request_id 15: Generated tokens=350
+Rank 5 --- Sample 124 --- request_id 16: Generated tokens=1012
+Rank 5 --- Sample 125 --- request_id 17: Generated tokens=185
+Rank 5 --- start 189, end 198
+Rank 7, Batch 1: execute time=49.34651827812195
+Rank 7 --- Sample 135 --- request_id 9: Generated tokens=101
+Rank 7 --- Sample 136 --- request_id 10: Generated tokens=672
+Rank 7 --- Sample 137 --- request_id 11: Generated tokens=50
+Rank 7 --- Sample 138 --- request_id 12: Generated tokens=24
+Rank 7 --- Sample 139 --- request_id 13: Generated tokens=21
+Rank 7 --- Sample 140 --- request_id 14: Generated tokens=489
+Rank 7 --- Sample 142 --- request_id 16: Generated tokens=36
+Rank 7 --- Sample 143 --- request_id 17: Generated tokens=1313
+Rank 7 --- start 207, end 216
+Rank 2, Batch 1: execute time=49.34767556190491
+Rank 2 --- Sample 91 --- request_id 10: Generated tokens=82
+Rank 2 --- Sample 92 --- request_id 11: Generated tokens=198
+Rank 2 --- Sample 93 --- request_id 12: Generated tokens=408
+Rank 2 --- Sample 94 --- request_id 13: Generated tokens=2
+Rank 2 --- Sample 95 --- request_id 14: Generated tokens=1507
+Rank 2 --- Sample 96 --- request_id 15: Generated tokens=42
+Rank 2 --- Sample 97 --- request_id 16: Generated tokens=360
+Rank 2 --- Sample 98 --- request_id 17: Generated tokens=1079
+Rank 2 --- start 162, end 171
+Rank 6, Batch 2: execute time=40.023314476013184
+Rank 6 --- Sample 198 --- request_id 18: Generated tokens=39
+Rank 6 --- Sample 199 --- request_id 19: Generated tokens=132
+Rank 6 --- Sample 200 --- request_id 20: Generated tokens=65
+Rank 6 --- Sample 201 --- request_id 21: Generated tokens=134
+Rank 6 --- Sample 202 --- request_id 22: Generated tokens=42
+Rank 6 --- Sample 203 --- request_id 23: Generated tokens=46
+Rank 6 --- Sample 204 --- request_id 24: Generated tokens=146
+Rank 6 --- Sample 205 --- request_id 25: Generated tokens=72
+Rank 6 --- start 270, end 279
+Rank 1, Batch 2: execute time=40.02389049530029
+Rank 1 --- Sample 153 --- request_id 18: Generated tokens=902
+Rank 1 --- Sample 155 --- request_id 20: Generated tokens=524
+Rank 1 --- Sample 156 --- request_id 21: Generated tokens=14
+Rank 1 --- Sample 157 --- request_id 22: Generated tokens=32
+Rank 1 --- Sample 158 --- request_id 23: Generated tokens=42
+Rank 1 --- Sample 159 --- request_id 24: Generated tokens=195
+Rank 1 --- Sample 160 --- request_id 25: Generated tokens=72
+Rank 1 --- Sample 161 --- request_id 26: Generated tokens=126
+Rank 1 --- start 225, end 234
+Rank 0, Batch 2: execute time=40.023794174194336
+Rank 0 --- Sample 144 --- request_id 18: Generated tokens=435
+Rank 0 --- Sample 147 --- request_id 21: Generated tokens=46
+Rank 0 --- Sample 148 --- request_id 22: Generated tokens=245
+Rank 0 --- Sample 149 --- request_id 23: Generated tokens=423
+Rank 0 --- Sample 150 --- request_id 24: Generated tokens=234
+Rank 0 --- Sample 151 --- request_id 25: Generated tokens=372
+Rank 0 --- Sample 152 --- request_id 26: Generated tokens=392
+Batch 2 completed by all ranks.
+Rank 0 --- start 216, end 225
+Rank 4, Batch 2: execute time=40.02137804031372
+Rank 4 --- Sample 182 --- request_id 20: Generated tokens=20
+Rank 4 --- Sample 183 --- request_id 21: Generated tokens=1097
+Rank 4 --- Sample 184 --- request_id 22: Generated tokens=74
+Rank 4 --- Sample 185 --- request_id 23: Generated tokens=44
+Rank 4 --- Sample 186 --- request_id 24: Generated tokens=50
+Rank 4 --- Sample 187 --- request_id 25: Generated tokens=268
+Rank 4 --- Sample 188 --- request_id 26: Generated tokens=435
+Rank 4 --- start 252, end 261
+Rank 5, Batch 2: execute time=40.02280354499817
+Rank 5 --- Sample 189 --- request_id 18: Generated tokens=141
+Rank 5 --- Sample 190 --- request_id 19: Generated tokens=1
+Rank 5 --- Sample 192 --- request_id 21: Generated tokens=126
+Rank 5 --- Sample 193 --- request_id 22: Generated tokens=13
+Rank 5 --- Sample 194 --- request_id 23: Generated tokens=160
+Rank 5 --- Sample 195 --- request_id 24: Generated tokens=67
+Rank 5 --- Sample 196 --- request_id 25: Generated tokens=838
+Rank 5 --- Sample 197 --- request_id 26: Generated tokens=267
+Rank 5 --- start 261, end 270
+Rank 2, Batch 2: execute time=12.66584324836731
+Rank 2 --- Sample 162 --- request_id 18: Generated tokens=401
+Rank 2 --- Sample 163 --- request_id 19: Generated tokens=372
+Rank 2 --- Sample 164 --- request_id 20: Generated tokens=38
+Rank 2 --- Sample 165 --- request_id 21: Generated tokens=265
+Rank 2 --- Sample 166 --- request_id 22: Generated tokens=105
+Rank 2 --- Sample 167 --- request_id 23: Generated tokens=81
+Rank 2 --- Sample 168 --- request_id 24: Generated tokens=602
+Rank 2 --- Sample 169 --- request_id 25: Generated tokens=294
+Rank 2 --- Sample 170 --- request_id 26: Generated tokens=13
+Rank 2 --- start 234, end 243
+Rank 3, Batch 2: execute time=18.492188692092896
+Rank 3 --- Sample 171 --- request_id 18: Generated tokens=750
+Rank 3 --- Sample 172 --- request_id 19: Generated tokens=25
+Rank 3 --- Sample 173 --- request_id 20: Generated tokens=42
+Rank 3 --- Sample 174 --- request_id 21: Generated tokens=743
+Rank 3 --- Sample 175 --- request_id 22: Generated tokens=15
+Rank 3 --- Sample 176 --- request_id 23: Generated tokens=170
+Rank 3 --- Sample 177 --- request_id 24: Generated tokens=489
+Rank 3 --- Sample 178 --- request_id 25: Generated tokens=32
+Rank 3 --- Sample 179 --- request_id 26: Generated tokens=45
+Rank 3 --- start 243, end 252
+Rank 7, Batch 2: execute time=40.020756006240845
+Rank 7 --- Sample 207 --- request_id 18: Generated tokens=35
+Rank 7 --- Sample 209 --- request_id 20: Generated tokens=1289
+Rank 7 --- Sample 210 --- request_id 21: Generated tokens=13
+Rank 7 --- Sample 211 --- request_id 22: Generated tokens=33
+Rank 7 --- Sample 212 --- request_id 23: Generated tokens=52
+Rank 7 --- Sample 213 --- request_id 24: Generated tokens=42
+Rank 7 --- Sample 214 --- request_id 25: Generated tokens=95
+Rank 7 --- Sample 215 --- request_id 26: Generated tokens=414
+Rank 7 --- start 279, end 288
+Rank 0, Batch 3: execute time=49.55260896682739
+Rank 0 --- Sample 217 --- request_id 28: Generated tokens=72
+Rank 0 --- Sample 218 --- request_id 29: Generated tokens=21
+Rank 0 --- Sample 219 --- request_id 30: Generated tokens=1224
+Rank 0 --- Sample 220 --- request_id 31: Generated tokens=103
+Rank 0 --- Sample 221 --- request_id 32: Generated tokens=89
+Rank 0 --- Sample 222 --- request_id 33: Generated tokens=122
+Rank 0 --- Sample 223 --- request_id 34: Generated tokens=50
+Rank 0 --- Sample 224 --- request_id 35: Generated tokens=103
+Batch 3 completed by all ranks.
+Rank 0 --- start 288, end 297
+Rank 3, Batch 3: execute time=49.5532431602478
+Rank 3 --- Sample 243 --- request_id 27: Generated tokens=14
+Rank 3 --- Sample 244 --- request_id 28: Generated tokens=42
+Rank 3 --- Sample 245 --- request_id 29: Generated tokens=122
+Rank 3 --- Sample 246 --- request_id 30: Generated tokens=17
+Rank 3 --- Sample 247 --- request_id 31: Generated tokens=83
+Rank 3 --- Sample 248 --- request_id 32: Generated tokens=50
+Rank 3 --- start 315, end 324
+Rank 4, Batch 3: execute time=49.55301642417908
+Rank 4 --- Sample 252 --- request_id 27: Generated tokens=306
+Rank 4 --- Sample 253 --- request_id 28: Generated tokens=26
+Rank 4 --- Sample 254 --- request_id 29: Generated tokens=146
+Rank 4 --- Sample 255 --- request_id 30: Generated tokens=14
+Rank 4 --- Sample 256 --- request_id 31: Generated tokens=251
+Rank 4 --- Sample 257 --- request_id 32: Generated tokens=183
+Rank 4 --- Sample 258 --- request_id 33: Generated tokens=45
+Rank 4 --- Sample 260 --- request_id 35: Generated tokens=1311
+Rank 4 --- start 324, end 333
+Rank 1, Batch 3: execute time=3.9920413494110107
+Rank 1 --- Sample 225 --- request_id 27: Generated tokens=121
+Rank 1 --- Sample 226 --- request_id 28: Generated tokens=71
+Rank 1 --- Sample 227 --- request_id 29: Generated tokens=154
+Rank 1 --- Sample 228 --- request_id 30: Generated tokens=156
+Rank 1 --- Sample 229 --- request_id 31: Generated tokens=167
+Rank 1 --- Sample 230 --- request_id 32: Generated tokens=52
+Rank 1 --- Sample 231 --- request_id 33: Generated tokens=20
+Rank 1 --- Sample 232 --- request_id 34: Generated tokens=55
+Rank 1 --- Sample 233 --- request_id 35: Generated tokens=39
+Rank 1 --- start 297, end 306
+Rank 2, Batch 3: execute time=23.98928141593933
+Rank 2 --- Sample 234 --- request_id 27: Generated tokens=70
+Rank 2 --- Sample 235 --- request_id 28: Generated tokens=21
+Rank 2 --- Sample 236 --- request_id 29: Generated tokens=132
+Rank 2 --- Sample 237 --- request_id 30: Generated tokens=130
+Rank 2 --- Sample 238 --- request_id 31: Generated tokens=465
+Rank 2 --- Sample 239 --- request_id 32: Generated tokens=146
+Rank 2 --- Sample 240 --- request_id 33: Generated tokens=13
+Rank 2 --- Sample 241 --- request_id 34: Generated tokens=160
+Rank 2 --- Sample 242 --- request_id 35: Generated tokens=674
+Rank 2 --- start 306, end 315
+Rank 5, Batch 3: execute time=46.67767572402954
+Rank 5 --- Sample 261 --- request_id 27: Generated tokens=231
+Rank 5 --- Sample 262 --- request_id 28: Generated tokens=42
+Rank 5 --- Sample 263 --- request_id 29: Generated tokens=1247
+Rank 5 --- Sample 264 --- request_id 30: Generated tokens=1
+Rank 5 --- Sample 265 --- request_id 31: Generated tokens=156
+Rank 5 --- Sample 266 --- request_id 32: Generated tokens=333
+Rank 5 --- Sample 267 --- request_id 33: Generated tokens=198
+Rank 5 --- Sample 268 --- request_id 34: Generated tokens=135
+Rank 5 --- Sample 269 --- request_id 35: Generated tokens=516
+Rank 5 --- start 333, end 342
+Rank 7, Batch 3: execute time=49.55209136009216
+Rank 7 --- Sample 280 --- request_id 28: Generated tokens=219
+Rank 7 --- Sample 282 --- request_id 30: Generated tokens=889
+Rank 7 --- Sample 283 --- request_id 31: Generated tokens=14
+Rank 7 --- Sample 284 --- request_id 32: Generated tokens=79
+Rank 7 --- Sample 285 --- request_id 33: Generated tokens=507
+Rank 7 --- Sample 287 --- request_id 35: Generated tokens=6
+Rank 7 --- start 351, end 360
+Rank 6, Batch 3: execute time=19.29366135597229
+Rank 6 --- Sample 270 --- request_id 27: Generated tokens=79
+Rank 6 --- Sample 271 --- request_id 28: Generated tokens=21
+Rank 6 --- Sample 272 --- request_id 29: Generated tokens=21
+Rank 6 --- Sample 273 --- request_id 30: Generated tokens=132
+Rank 6 --- Sample 274 --- request_id 31: Generated tokens=555
+Rank 6 --- Sample 275 --- request_id 32: Generated tokens=126
+Rank 6 --- Sample 276 --- request_id 33: Generated tokens=328
+Rank 6 --- Sample 277 --- request_id 34: Generated tokens=198
+Rank 6 --- Sample 278 --- request_id 35: Generated tokens=103
+Rank 6 --- start 342, end 351
+Rank 1, Batch 4: execute time=47.708744525909424
+Rank 1 --- Sample 298 --- request_id 37: Generated tokens=235
+Rank 1 --- Sample 299 --- request_id 38: Generated tokens=65
+Rank 1 --- Sample 301 --- request_id 40: Generated tokens=607
+Rank 1 --- Sample 302 --- request_id 41: Generated tokens=1
+Rank 1 --- Sample 304 --- request_id 43: Generated tokens=24
+Rank 1 --- Sample 305 --- request_id 44: Generated tokens=21
+Rank 1 --- start 369, end 378
+Rank 0, Batch 4: execute time=18.503753185272217
+Rank 0 --- Sample 288 --- request_id 36: Generated tokens=580
+Rank 0 --- Sample 289 --- request_id 37: Generated tokens=525
+Rank 0 --- Sample 290 --- request_id 38: Generated tokens=39
+Rank 0 --- Sample 291 --- request_id 39: Generated tokens=631
+Rank 0 --- Sample 292 --- request_id 40: Generated tokens=350
+Rank 0 --- Sample 293 --- request_id 41: Generated tokens=21
+Rank 0 --- Sample 294 --- request_id 42: Generated tokens=278
+Rank 0 --- Sample 295 --- request_id 43: Generated tokens=15
+Rank 0 --- Sample 296 --- request_id 44: Generated tokens=290
+Batch 4 completed by all ranks.
+Rank 0 --- start 360, end 369
+Rank 2, Batch 4: execute time=8.242891788482666
+Rank 2 --- Sample 306 --- request_id 36: Generated tokens=146
+Rank 2 --- Sample 307 --- request_id 37: Generated tokens=24
+Rank 2 --- Sample 308 --- request_id 38: Generated tokens=29
+Rank 2 --- Sample 309 --- request_id 39: Generated tokens=42
+Rank 2 --- Sample 310 --- request_id 40: Generated tokens=46
+Rank 2 --- Sample 311 --- request_id 41: Generated tokens=33
+Rank 2 --- Sample 312 --- request_id 42: Generated tokens=216
+Rank 2 --- Sample 313 --- request_id 43: Generated tokens=14
+Rank 2 --- Sample 314 --- request_id 44: Generated tokens=372
+Rank 2 --- start 378, end 387
+Rank 3, Batch 4: execute time=47.70880603790283
+Rank 3 --- Sample 315 --- request_id 36: Generated tokens=78
+Rank 3 --- Sample 317 --- request_id 38: Generated tokens=185
+Rank 3 --- Sample 318 --- request_id 39: Generated tokens=42
+Rank 3 --- Sample 319 --- request_id 40: Generated tokens=212
+Rank 3 --- Sample 320 --- request_id 41: Generated tokens=343
+Rank 3 --- Sample 321 --- request_id 42: Generated tokens=619
+Rank 3 --- Sample 323 --- request_id 44: Generated tokens=251
+Rank 3 --- start 387, end 396
+Rank 6, Batch 4: execute time=47.706655740737915
+Rank 6 --- Sample 343 --- request_id 37: Generated tokens=372
+Rank 6 --- Sample 345 --- request_id 39: Generated tokens=108
+Rank 6 --- Sample 346 --- request_id 40: Generated tokens=229
+Rank 6 --- Sample 347 --- request_id 41: Generated tokens=183
+Rank 6 --- Sample 348 --- request_id 42: Generated tokens=238
+Rank 6 --- Sample 349 --- request_id 43: Generated tokens=561
+Rank 6 --- Sample 350 --- request_id 44: Generated tokens=21
+Rank 6 --- start 414, end 423
+Rank 4, Batch 4: execute time=7.669101238250732
+Rank 4 --- Sample 324 --- request_id 36: Generated tokens=236
+Rank 4 --- Sample 325 --- request_id 37: Generated tokens=357
+Rank 4 --- Sample 326 --- request_id 38: Generated tokens=37
+Rank 4 --- Sample 327 --- request_id 39: Generated tokens=328
+Rank 4 --- Sample 328 --- request_id 40: Generated tokens=39
+Rank 4 --- Sample 329 --- request_id 41: Generated tokens=223
+Rank 4 --- Sample 330 --- request_id 42: Generated tokens=115
+Rank 4 --- Sample 331 --- request_id 43: Generated tokens=233
+Rank 4 --- Sample 332 --- request_id 44: Generated tokens=74
+Rank 4 --- start 396, end 405
+Rank 5, Batch 4: execute time=9.863868951797485
+Rank 5 --- Sample 333 --- request_id 36: Generated tokens=94
+Rank 5 --- Sample 334 --- request_id 37: Generated tokens=105
+Rank 5 --- Sample 335 --- request_id 38: Generated tokens=2
+Rank 5 --- Sample 336 --- request_id 39: Generated tokens=25
+Rank 5 --- Sample 337 --- request_id 40: Generated tokens=215
+Rank 5 --- Sample 338 --- request_id 41: Generated tokens=413
+Rank 5 --- Sample 339 --- request_id 42: Generated tokens=284
+Rank 5 --- Sample 340 --- request_id 43: Generated tokens=207
+Rank 5 --- Sample 341 --- request_id 44: Generated tokens=78
+Rank 5 --- start 405, end 414
+Rank 7, Batch 4: execute time=47.7071213722229
+Rank 7 --- Sample 351 --- request_id 36: Generated tokens=2
+Rank 7 --- Sample 352 --- request_id 37: Generated tokens=740
+Rank 7 --- Sample 353 --- request_id 38: Generated tokens=3
+Rank 7 --- Sample 354 --- request_id 39: Generated tokens=21
+Rank 7 --- Sample 355 --- request_id 40: Generated tokens=292
+Rank 7 --- Sample 357 --- request_id 42: Generated tokens=1355
+Rank 7 --- Sample 358 --- request_id 43: Generated tokens=1
+Rank 7 --- Sample 359 --- request_id 44: Generated tokens=49
+Rank 7 --- start 423, end 432
+Rank 5, Batch 5: execute time=36.36319899559021
+Rank 5 --- Sample 406 --- request_id 46: Generated tokens=326
+Rank 5 --- Sample 407 --- request_id 47: Generated tokens=643
+Rank 5 --- Sample 408 --- request_id 48: Generated tokens=1003
+Rank 5 --- Sample 409 --- request_id 49: Generated tokens=190
+Rank 5 --- Sample 410 --- request_id 50: Generated tokens=660
+Rank 5 --- Sample 411 --- request_id 51: Generated tokens=430
+Rank 5 --- Sample 412 --- request_id 52: Generated tokens=122
+Rank 5 --- Sample 413 --- request_id 53: Generated tokens=14
+Rank 5 --- start 477, end 486
+Rank 7, Batch 5: execute time=36.36132025718689
+Rank 7 --- Sample 423 --- request_id 45: Generated tokens=74
+Rank 7 --- Sample 424 --- request_id 46: Generated tokens=122
+Rank 7 --- Sample 425 --- request_id 47: Generated tokens=6
+Rank 7 --- Sample 426 --- request_id 48: Generated tokens=103
+Rank 7 --- Sample 427 --- request_id 49: Generated tokens=142
+Rank 7 --- Sample 428 --- request_id 50: Generated tokens=36
+Rank 7 --- Sample 429 --- request_id 51: Generated tokens=228
+Rank 7 --- Sample 430 --- request_id 52: Generated tokens=215
+Rank 7 --- start 495, end 504
+Rank 1, Batch 5: execute time=36.370919942855835
+Rank 1 --- Sample 371 --- request_id 47: Generated tokens=292
+Rank 1 --- Sample 372 --- request_id 48: Generated tokens=446
+Rank 1 --- Sample 373 --- request_id 49: Generated tokens=456
+Rank 1 --- Sample 374 --- request_id 50: Generated tokens=457
+Rank 1 --- Sample 375 --- request_id 51: Generated tokens=468
+Rank 1 --- Sample 376 --- request_id 52: Generated tokens=14
+Rank 1 --- start 441, end 450
+Rank 0, Batch 5: execute time=35.63849878311157
+Rank 0 --- Sample 360 --- request_id 45: Generated tokens=22
+Rank 0 --- Sample 361 --- request_id 46: Generated tokens=215
+Rank 0 --- Sample 362 --- request_id 47: Generated tokens=49
+Rank 0 --- Sample 363 --- request_id 48: Generated tokens=726
+Rank 0 --- Sample 364 --- request_id 49: Generated tokens=504
+Rank 0 --- Sample 365 --- request_id 50: Generated tokens=418
+Rank 0 --- Sample 366 --- request_id 51: Generated tokens=72
+Rank 0 --- Sample 367 --- request_id 52: Generated tokens=1109
+Rank 0 --- Sample 368 --- request_id 53: Generated tokens=121
+Batch 5 completed by all ranks.
+Rank 0 --- start 432, end 441
+Rank 3, Batch 5: execute time=10.208615064620972
+Rank 3 --- Sample 387 --- request_id 45: Generated tokens=223
+Rank 3 --- Sample 388 --- request_id 46: Generated tokens=86
+Rank 3 --- Sample 389 --- request_id 47: Generated tokens=436
+Rank 3 --- Sample 390 --- request_id 48: Generated tokens=68
+Rank 3 --- Sample 391 --- request_id 49: Generated tokens=178
+Rank 3 --- Sample 392 --- request_id 50: Generated tokens=45
+Rank 3 --- Sample 393 --- request_id 51: Generated tokens=464
+Rank 3 --- Sample 394 --- request_id 52: Generated tokens=357
+Rank 3 --- Sample 395 --- request_id 53: Generated tokens=70
+Rank 3 --- start 459, end 468
+Rank 2, Batch 5: execute time=17.18920397758484
+Rank 2 --- Sample 378 --- request_id 45: Generated tokens=339
+Rank 2 --- Sample 379 --- request_id 46: Generated tokens=42
+Rank 2 --- Sample 380 --- request_id 47: Generated tokens=642
+Rank 2 --- Sample 381 --- request_id 48: Generated tokens=132
+Rank 2 --- Sample 382 --- request_id 49: Generated tokens=337
+Rank 2 --- Sample 383 --- request_id 50: Generated tokens=98
+Rank 2 --- Sample 384 --- request_id 51: Generated tokens=42
+Rank 2 --- Sample 385 --- request_id 52: Generated tokens=251
+Rank 2 --- Sample 386 --- request_id 53: Generated tokens=32
+Rank 2 --- start 450, end 459
+Rank 4, Batch 5: execute time=36.36508250236511
+Rank 4 --- Sample 396 --- request_id 45: Generated tokens=408
+Rank 4 --- Sample 398 --- request_id 47: Generated tokens=401
+Rank 4 --- Sample 399 --- request_id 48: Generated tokens=58
+Rank 4 --- Sample 400 --- request_id 49: Generated tokens=86
+Rank 4 --- Sample 402 --- request_id 51: Generated tokens=145
+Rank 4 --- Sample 403 --- request_id 52: Generated tokens=21
+Rank 4 --- Sample 404 --- request_id 53: Generated tokens=233
+Rank 4 --- start 468, end 477
+Rank 6, Batch 5: execute time=36.363529443740845
+Rank 6 --- Sample 414 --- request_id 45: Generated tokens=32
+Rank 6 --- Sample 415 --- request_id 46: Generated tokens=578
+Rank 6 --- Sample 416 --- request_id 47: Generated tokens=671
+Rank 6 --- Sample 417 --- request_id 48: Generated tokens=1
+Rank 6 --- Sample 418 --- request_id 49: Generated tokens=76
+Rank 6 --- Sample 419 --- request_id 50: Generated tokens=605
+Rank 6 --- Sample 420 --- request_id 51: Generated tokens=42
+Rank 6 --- Sample 421 --- request_id 52: Generated tokens=49
+Rank 6 --- start 486, end 495
+Killing process 43420 that didn't stop within 5 minutes.

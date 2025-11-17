@@ -1,0 +1,85 @@
+INFO 06-27 03:55:07 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-27 03:55:14 [config.py:717] This model supports multiple tasks: {'score', 'embed', 'classify', 'reward', 'generate'}. Defaulting to 'generate'.
+INFO 06-27 03:55:14 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-27 03:55:14 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 06-27 03:55:14 [config.py:717] This model supports multiple tasks: {'score', 'embed', 'classify', 'reward', 'generate'}. Defaulting to 'generate'.
+INFO 06-27 03:55:14 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 06-27 03:55:14 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+WARNING 06-27 03:55:15 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-27 03:55:15 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+INFO 06-27 03:55:18 [__init__.py:239] Automatically detected platform cuda.
+INFO 06-27 03:55:19 [__init__.py:239] Automatically detected platform cuda.
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:21 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=42, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:21 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/root/meta-llama/Llama-2-13b-hf', speculative_config=None, tokenizer='/root/meta-llama/Llama-2-13b-hf', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=2048, download_dir=None, load_format=LoadFormat.AUTO, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=42, served_model_name=/root/meta-llama/Llama-2-13b-hf, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_1 pid=21848)[0;0m WARNING 06-27 03:55:21 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f2dfc654290>
+[1;36m(EngineCore_0 pid=21807)[0;0m WARNING 06-27 03:55:21 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7f615ae02b70>
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:21 [parallel_state.py:883] Adjusting world_size=2 rank=0 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:21 [parallel_state.py:883] Adjusting world_size=2 rank=1 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:22 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:22 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:22 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:22 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:22 [parallel_state.py:1004] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:22 [parallel_state.py:1004] rank 1 in world size 2 is assigned as DP rank 1, PP rank 0, TP rank 0
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:22 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:22 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_0 pid=21807)[0;0m WARNING 06-27 03:55:22 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_1 pid=21848)[0;0m WARNING 06-27 03:55:22 [topk_topp_sampler.py:69] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:22 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:22 [gpu_model_runner.py:1329] Starting to load model /root/meta-llama/Llama-2-13b-hf...
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:28 [loader.py:458] Loading weights took 5.76 seconds
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:28 [loader.py:458] Loading weights took 5.77 seconds
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:28 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.893246 seconds
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:28 [gpu_model_runner.py:1347] Model loading took 24.2836 GiB and 5.896654 seconds
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:31 [kv_cache_utils.py:634] GPU KV cache size: 58,112 tokens
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:31 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 28.38x
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:31 [kv_cache_utils.py:634] GPU KV cache size: 57,568 tokens
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:31 [kv_cache_utils.py:637] Maximum concurrency for 2,048 tokens per request: 28.11x
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:31 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.40 seconds
+[1;36m(EngineCore_0 pid=21807)[0;0m INFO 06-27 03:55:31 [core.py:655] DP engine!!!
+INFO 06-27 03:55:31 [core_client.py:439] Core engine process 0 ready.
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:31 [core.py:159] init engine (profile, create kv cache, warmup model) took 2.40 seconds
+[1;36m(EngineCore_1 pid=21848)[0;0m INFO 06-27 03:55:31 [core.py:655] DP engine!!!
+INFO 06-27 03:55:31 [core_client.py:439] Core engine process 1 ready.
+Rank 1 --- start 8, end 16
+Rank 0 --- start 0, end 8
+Rank 1, Batch 0: execute time=41.98188638687134
+Rank 1 --- Sample 8 --- request_id 0: Generated tokens=76
+Rank 1 --- Sample 9 --- request_id 1: Generated tokens=2045
+Rank 1 --- Sample 10 --- request_id 2: Generated tokens=21
+Rank 1 --- Sample 11 --- request_id 3: Generated tokens=229
+Rank 1 --- Sample 12 --- request_id 4: Generated tokens=996
+Rank 1 --- Sample 13 --- request_id 5: Generated tokens=23
+Rank 1 --- Sample 14 --- request_id 6: Generated tokens=95
+Rank 1 --- Sample 15 --- request_id 7: Generated tokens=156
+Rank 1 --- start 24, end 32
+Rank 0, Batch 0: execute time=32.2620735168457
+Rank 0 --- Sample 0 --- request_id 0: Generated tokens=631
+Rank 0 --- Sample 1 --- request_id 1: Generated tokens=372
+Rank 0 --- Sample 2 --- request_id 2: Generated tokens=183
+Rank 0 --- Sample 3 --- request_id 3: Generated tokens=1587
+Rank 0 --- Sample 4 --- request_id 4: Generated tokens=160
+Rank 0 --- Sample 5 --- request_id 5: Generated tokens=42
+Rank 0 --- Sample 6 --- request_id 6: Generated tokens=42
+Rank 0 --- Sample 7 --- request_id 7: Generated tokens=79
+Batch 0 completed by all ranks.
+Rank 0 --- start 16, end 24
+Rank 0, Batch 1: execute time=27.10360050201416
+Rank 0 --- Sample 16 --- request_id 8: Generated tokens=1083
+Rank 0 --- Sample 17 --- request_id 9: Generated tokens=80
+Rank 0 --- Sample 18 --- request_id 10: Generated tokens=103
+Rank 0 --- Sample 19 --- request_id 11: Generated tokens=70
+Rank 0 --- Sample 20 --- request_id 12: Generated tokens=602
+Rank 0 --- Sample 21 --- request_id 13: Generated tokens=86
+Rank 0 --- Sample 22 --- request_id 14: Generated tokens=213
+Rank 0 --- Sample 23 --- request_id 15: Generated tokens=13
+Batch 1 completed by all ranks.
+Rank 1, Batch 1: execute time=16.33693242073059
+Rank 1 --- Sample 24 --- request_id 8: Generated tokens=353
+Rank 1 --- Sample 25 --- request_id 9: Generated tokens=549
+Rank 1 --- Sample 26 --- request_id 10: Generated tokens=44
+Rank 1 --- Sample 27 --- request_id 11: Generated tokens=25
+Rank 1 --- Sample 28 --- request_id 12: Generated tokens=332
+Rank 1 --- Sample 29 --- request_id 13: Generated tokens=32
+Rank 1 --- Sample 30 --- request_id 14: Generated tokens=282
+Rank 1 --- Sample 31 --- request_id 15: Generated tokens=810

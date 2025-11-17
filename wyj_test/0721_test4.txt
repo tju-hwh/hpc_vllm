@@ -1,0 +1,66 @@
+INFO 07-21 13:21:46 [__init__.py:239] Automatically detected platform cuda.
+INFO 07-21 13:21:59 [config.py:717] This model supports multiple tasks: {'generate', 'embed', 'reward', 'score', 'classify'}. Defaulting to 'generate'.
+INFO 07-21 13:21:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 07-21 13:21:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+INFO 07-21 13:21:59 [config.py:717] This model supports multiple tasks: {'generate', 'embed', 'reward', 'score', 'classify'}. Defaulting to 'generate'.
+INFO 07-21 13:21:59 [config.py:2019] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 07-21 13:21:59 [cuda.py:93] To see benefits of async output processing, enable CUDA graph. Since, enforce-eager is enabled, async output processor cannot be used
+WARNING 07-21 13:22:01 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 07-21 13:22:01 [utils.py:2382] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/getting_started/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+INFO 07-21 13:22:09 [__init__.py:239] Automatically detected platform cuda.
+INFO 07-21 13:22:09 [__init__.py:239] Automatically detected platform cuda.
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:12 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/openbayes/home/models/Qwen2.5-0.5B', speculative_config=None, tokenizer='/openbayes/home/models/Qwen2.5-0.5B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=42, served_model_name=/openbayes/home/models/Qwen2.5-0.5B, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:12 [core.py:58] Initializing a V1 LLM engine (v0.8.5.post1) with config: model='/openbayes/home/models/Qwen2.5-0.5B', speculative_config=None, tokenizer='/openbayes/home/models/Qwen2.5-0.5B', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.bfloat16, max_seq_len=32768, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=True, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(guided_decoding_backend='auto', reasoning_backend=None), observability_config=ObservabilityConfig(show_hidden_metrics=False, otlp_traces_endpoint=None, collect_model_forward_time=False, collect_model_execute_time=False), seed=42, served_model_name=/openbayes/home/models/Qwen2.5-0.5B, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=False, disable_mm_preprocessor_cache=False, mm_processor_kwargs=None, pooler_config=None, compilation_config={"splitting_ops":[],"compile_sizes":[],"cudagraph_capture_sizes":[],"max_capture_size":0}
+[1;36m(EngineCore_0 pid=18338)[0;0m WARNING 07-21 13:22:12 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fbea0f29ff0>
+[1;36m(EngineCore_1 pid=18337)[0;0m WARNING 07-21 13:22:12 [utils.py:2522] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7fe53bda1ff0>
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:13 [parallel_state.py:883] Adjusting world_size=2 rank=0 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:13 [parallel_state.py:883] Adjusting world_size=2 rank=1 distributed_init_method=tcp://127.0.0.1:12337 for DP
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [utils.py:1055] Found nccl from library libnccl.so.2
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [pynccl.py:69] vLLM is using nccl==2.21.5
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [parallel_state.py:1004] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [parallel_state.py:1004] rank 1 in world size 2 is assigned as DP rank 1, PP rank 0, TP rank 0
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [topk_topp_sampler.py:59] Using FlashInfer for top-p & top-k sampling.
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [cuda.py:221] Using Flash Attention backend on V1 engine.
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [topk_topp_sampler.py:59] Using FlashInfer for top-p & top-k sampling.
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:14 [gpu_model_runner.py:1329] Starting to load model /openbayes/home/models/Qwen2.5-0.5B...
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:14 [gpu_model_runner.py:1329] Starting to load model /openbayes/home/models/Qwen2.5-0.5B...
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:15 [loader.py:458] Loading weights took 0.17 seconds
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:15 [loader.py:458] Loading weights took 0.18 seconds
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:15 [gpu_model_runner.py:1347] Model loading took 0.9266 GiB and 0.491425 seconds
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:15 [gpu_model_runner.py:1347] Model loading took 0.9266 GiB and 0.502023 seconds
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:16 [kv_cache_utils.py:634] GPU KV cache size: 5,854,784 tokens
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:16 [kv_cache_utils.py:637] Maximum concurrency for 32,768 tokens per request: 178.67x
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:16 [kv_cache_utils.py:634] GPU KV cache size: 5,890,400 tokens
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:16 [kv_cache_utils.py:637] Maximum concurrency for 32,768 tokens per request: 179.76x
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:16 [core.py:159] init engine (profile, create kv cache, warmup model) took 1.35 seconds
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:16 [core.py:159] init engine (profile, create kv cache, warmup model) took 1.39 seconds
+[1;36m(EngineCore_1 pid=18337)[0;0m INFO 07-21 13:22:17 [core.py:656] DP engine!!!
+INFO 07-21 13:22:17 [core_client.py:439] Core engine process 1 ready.
+[1;36m(EngineCore_0 pid=18338)[0;0m INFO 07-21 13:22:17 [core.py:656] DP engine!!!
+INFO 07-21 13:22:17 [core_client.py:439] Core engine process 0 ready.
+Rank 1 --- start 8, end 16
+Rank 0 --- start 0, end 8
+Rank 1, Batch 0: execute time=8.17237114906311
+Rank 1 --- Sample 8 --- request_id 0: Generated tokens=390
+Rank 1 --- Sample 9 --- request_id 1: Generated tokens=74
+Rank 1 --- Sample 10 --- request_id 2: Generated tokens=798
+Rank 1 --- Sample 11 --- request_id 3: Generated tokens=365
+Rank 1 --- Sample 12 --- request_id 4: Generated tokens=600
+Rank 1 --- Sample 13 --- request_id 5: Generated tokens=72
+Rank 1 --- Sample 14 --- request_id 6: Generated tokens=68
+Rank 1 --- Sample 15 --- request_id 7: Generated tokens=675
+Rank 1 --- start 24, end 32
+Rank 0, Batch 0: execute time=307.9339962005615
+Rank 0 --- Sample 0 --- request_id 0: Generated tokens=45
+Rank 0 --- Sample 1 --- request_id 1: Generated tokens=306
+Rank 0 --- Sample 2 --- request_id 2: Generated tokens=32691
+Rank 0 --- Sample 3 --- request_id 3: Generated tokens=124
+Rank 0 --- Sample 4 --- request_id 4: Generated tokens=271
+Rank 0 --- Sample 5 --- request_id 5: Generated tokens=211
+Rank 0 --- Sample 6 --- request_id 6: Generated tokens=32541
+Rank 0 --- Sample 7 --- request_id 7: Generated tokens=32739
+Batch 0 completed by all ranks.
+Rank 0 --- start 16, end 24
